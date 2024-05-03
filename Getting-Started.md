@@ -1,15 +1,9 @@
-# Getting started locally
-
-To get a good launching point for working on this project, follow the instructions in this Wiki **in the order they appear in**.
-
----
+To get a good launching point for working on this project, follow the instructions in this README **in the order they appear**.
 
 > [!CAUTION]
-> There are steps labelled as [Recommended]. These can be skipped. However,
-> following them will significantly improve your developer experience and we
-> highly recommend following them.
-
----
+> There are steps labelled as **[Recommended]**. These can be skipped. However,
+> following them will **significantly** improve your developer experience
+> and we highly recommend following them.
 
 ## Prerequisites
 
@@ -18,7 +12,7 @@ To get a good launching point for working on this project, follow the instructio
 Ensure you have the latest version **_(LTS)_** of
 [NodeJS](https://nodejs.org/download/) installed on your machine.
 
-#### PNPM [Mandatory]
+### PNPM [Mandatory]
 
 This project uses [PNPM](https://pnpm.io/) as its dependency manager. Install it on your local
 machine to manage all the packages in the `package.json` as well as run the
@@ -26,7 +20,7 @@ scripts for **developing**, **testing** and **previewing** the application.
 
 ### Docker [Recommended]
 
-While it is not necessary to use Docker for the application to run,
+While it is not necessary for the code to run,
 the backend and data served by this application come from various
 [Docker](https://docker.com/) images running in the background. These images are:
 
@@ -39,19 +33,20 @@ the backend and data served by this application come from various
 
 We suggest that you have
 [Docker Desktop](https://www.docker.com/products/docker-desktop/)
-installed and running these images to access test data during development.
+installed and running these image to access test data during development.
 
 ## Configuration
 
 After cloning the repository to your local machine, follow these steps:
 
-1. [Mandatory] Create a copy of the `.env.example` and rename it to `.env`.
+1. **[Mandatory]** Create a copy of the `.env.example` and rename it to `.env`.
    **It is important that you maintain the names of the keys**.
-2. [Mandatory] Fill in the values of the `.env` file with your custom
-   values. If unsure which values to use, consult each container image's documentation.
-3. [Recommended] In the folder `/docker/meilisync/`, create a copy of
+2. **[Mandatory]** Fill in the values of the `.env` file with your own custom
+   values. If unsure which values to use, consult the documentation
+   of each container image provided above.
+3. **[Recommended]** In the folder `/docker/meilisync/`, create a copy of
    `config.example.yml` in the same folder and rename it to `config.yml`.
-4. [Recommended] Fill in the missing values of the `config.yml` with the
+4. **[Recommended]** Fill in the missing values of the `config.yml` with the
    corresponding values in your `.env`.
 
 ## Starting up the application
