@@ -4,7 +4,7 @@ To get a good launching point for working on this project, follow the instructio
 
 ---
 
-> [!TIP]
+> [!CAUTION]
 > There are steps labelled as [Recommended]. These can be skipped. However,
 > following them will significantly improve your developer experience and we
 > highly recommend following them.
