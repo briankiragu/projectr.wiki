@@ -1,2 +1,4 @@
-* [Home](https://github.com/briankiragu/projectr/wiki)
-* [Getting Started](https://github.com/briankiragu/projectr/wiki/Getting-Started)
+- [Home](https://github.com/briankiragu/projectr/wiki)
+- [Getting Started](https://github.com/briankiragu/projectr/wiki/Getting-Started)
+  - [Technologies Used](https://github.com/briankiragu/projectr/wiki/Technologies)
+  - [Prerequisites](https://github.com/briankiragu/projectr/wiki/Getting-Started#prerequisites)
