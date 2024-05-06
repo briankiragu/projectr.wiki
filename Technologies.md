@@ -1,5 +1,3 @@
-# Technologies Used
-
 In this project, we use several technologies to deliver our service. A combination of front-end and back-end tools make the world go round!
 
 ---
